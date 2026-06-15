@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card{
+    width: 200px;
+    height: 100px;
+    border:2px solid black;
+  
+    p{
+        font-size: 20px;
+        text-align: center;
+        vertical-align: center;
+        padding-top: 40px;
+        b{
+            font-size: 30px;
+        }
+    }
+}
+.card:nth-child(1){
+    
+font-family: Arial, Helvetica, sans-serif;
+background-color: lightblue;
+}
+.card:nth-child(2){
+        height: 150px;
+font-family: 'Courier New', Courier, monospace;
+background-color: lightgreen;
+}
+.card:nth-child(3){
+        height: 200px;
+font-family: 'Times New Roman', Times, serif;
+background-color: lightyellow;
+}
+.card:nth-child(4){
+        height: 250px;
+font-family: 'Georgia', serif;
+background-color: lightcoral;
+}
+
+ .container{
+    display:flex;
+    justify-content:center;
+    align-items:baseline;
+    gap:40px;
+    flex-wrap:wrap;
+    
+}
+.card:nth-child(1){
+background-image:url(/images/babe.png);
+background-size:cover;
+}
+.card:nth-child(2){
+background-image:url(/images/Senior.png);
+background-size:cover;
+}
+.card:nth-child(3){
+background-image:url(/images/father.png);
+background-size:cover;
+}
+.card:nth-child(4){
+background-image:url(/images/mother.png);
+background-size:cover;
+}
